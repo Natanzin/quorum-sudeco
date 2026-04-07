@@ -1,0 +1,15 @@
+# Node
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Logs
+logs/
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Ambiente
+.env
